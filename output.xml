@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.3 on win32)" generated="2025-11-01T23:38:47.351941" rpa="false" schemaversion="5">
+<suite id="s1" name="Robotsparebinindustries" source="D:\Robot_Framework\Robot_Task19\testcases\robotsparebinindustries.robot">
+<test id="s1-t1" name="Test-Case - This test case verifies that a user can login successfully and log out" line="9">
+<kw name="Open Browser To Login Page" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-01T23:38:47.809335" level="INFO">Opening browser 'chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-01T23:38:47.808714" elapsed="5.110309"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-01T23:38:52.919479" elapsed="0.055262"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>id:username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-01T23:38:52.975059" elapsed="0.019336"/>
+</kw>
+<doc>Opens the browser and navigates to RobotSpareBin login page.</doc>
+<status status="PASS" start="2025-11-01T23:38:47.806983" elapsed="5.187676"/>
+</kw>
+<kw name="Input Credentials And Submit" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-01T23:38:52.996501" level="INFO">Typing text 'maria' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-01T23:38:52.995982" elapsed="0.187560"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-01T23:38:53.184739" level="INFO">Typing text 'thoushallnotpass' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-01T23:38:53.183889" elapsed="0.118408"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-01T23:38:53.302861" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>xpath=//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-01T23:38:53.302574" elapsed="0.095593"/>
+</kw>
+<doc>Enters username and password, then clicks submit.</doc>
+<status status="PASS" start="2025-11-01T23:38:52.995295" elapsed="0.403037"/>
+</kw>
+<kw name="Verify Successful Login" owner="keywords">
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//span[@class="username"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-01T23:38:53.399056" elapsed="1.571352"/>
+</kw>
+<doc>Verifies successful login by checking for the welcome header.</doc>
+<status status="PASS" start="2025-11-01T23:38:53.398715" elapsed="1.571858"/>
+</kw>
+<kw name="Logout From Application" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-01T23:38:54.971741" level="INFO">Clicking button 'id:logout'.</msg>
+<arg>id:logout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-01T23:38:54.971513" elapsed="0.098883"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>id:username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-01T23:38:55.070700" elapsed="1.516415"/>
+</kw>
+<doc>Logs out and confirms the login page appears again.</doc>
+<status status="PASS" start="2025-11-01T23:38:54.971078" elapsed="1.616206"/>
+</kw>
+<kw name="Close Browser Session" owner="keywords">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-01T23:38:56.588528" elapsed="2.290705"/>
+</kw>
+<doc>Closes all browser windows.</doc>
+<status status="PASS" start="2025-11-01T23:38:56.587776" elapsed="2.291757"/>
+</kw>
+<status status="PASS" start="2025-11-01T23:38:47.805325" elapsed="11.074900"/>
+</test>
+<doc>Test suite to verify login functionality of Robot Spare Bin Industries app.</doc>
+<status status="PASS" start="2025-11-01T23:38:47.354233" elapsed="11.527657"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robotsparebinindustries" id="s1" pass="1" fail="0" skip="0">Robotsparebinindustries</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
